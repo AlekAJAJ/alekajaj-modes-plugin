@@ -1,0 +1,13 @@
+{
+  "name": "alekajaj-modes",
+  "owner": {
+    "name": "Alekajaj"
+  },
+  "plugins": [
+    {
+      "name": "alekajaj-modes",
+      "source": "./",
+      "description": "5 custom response modes by Alekajaj: artifacts, ghost, godmode, L99, OODA"
+    }
+  ]
+}
